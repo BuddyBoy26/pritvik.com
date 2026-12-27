@@ -353,8 +353,8 @@ export async function createCity(canvas: HTMLCanvasElement, chapters: Chapter[],
     if (wsum > 0.001) look.lerp(tmp.divideScalar(wsum), Math.min(1, wsum));
     if (!opts.reduced) { sx += (mx - sx) * Math.min(1, dt * 4); sy += (my - sy) * Math.min(1, dt * 4); p.y += Math.sin(now / 1100) * 0.5; }
     camera.position.copy(p);
-    fwd.copy(look).sub(p).applyAxisAngle(up, -sx * 0.55);
-    fwd.y -= sy * 0.34 * fwd.length();
+    fwd.copy(look).sub(p).applyAxisAngle(up, -sx * 0.85);
+    fwd.y -= sy * 0.48 * fwd.length();
     camera.lookAt(fwd.add(p));
     const t0 = curve.getTangentAt(uc), t1 = curve.getTangentAt(Math.min(1, uc + 0.004));
     const turn = t0.x * t1.z - t0.z * t1.x;
