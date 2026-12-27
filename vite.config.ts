@@ -8,5 +8,6 @@ export default defineConfig({
       html.replace('<!--BODY-->', renderBody())
         .replaceAll('%TITLE%', head.title).replaceAll('%DESC%', head.description).replaceAll('%URL%', head.url),
   }],
+  base: './',
   build: { target: 'es2020', chunkSizeWarningLimit: 900 },
 });
