@@ -34,6 +34,10 @@ export const site = {
   // one-time activation email to that inbox. After activating, you can swap the address for
   // the random alias FormSubmit gives you so the address is not in the page source.
   formEndpoint: 'https://formsubmit.co/ajax/pritvikps26@gmail.com',
+  // Photo-real city: Google Photorealistic 3D Tiles through Cesium ion (free plan = personal, non-commercial).
+  // The Cesium ion token is read at build time from VITE_ION_TOKEN (put it in .env.local, which git ignores).
+  // Without a token the site uses the built-in open-data city instead.
+  ionAsset: '2275207',
   social: [
     { label: 'GitHub', href: 'https://github.com/BuddyBoy26' },
     // { label: 'LinkedIn', href: 'https://www.linkedin.com/in/<your-handle>' },

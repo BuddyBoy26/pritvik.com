@@ -17,7 +17,7 @@ const chips = (xs: string[]) => `<ul class="chips" aria-label="Built with">${xs.
 function landmark(p: Project, i: number, label: string) {
   const side = i % 2 ? 'left' : 'right';
   return `
-<section class="chapter landmark ${side}" id="${p.id}" data-target="${p.id}" data-tower="${p.tower}" aria-labelledby="${p.id}-h">
+<section class="chapter landmark ${side}" id="${p.id}" data-target="${p.id}" aria-labelledby="${p.id}-h">
   <article class="panel">
     <p class="kicker"><span class="tag">${e(label)}</span>${e(p.kicker)}</p>
     <h2 id="${p.id}-h">${e(p.name)}</h2>
@@ -77,6 +77,7 @@ export function renderBody() {
   return `
 <a class="skip" href="#main">Skip to content</a>
 <canvas id="city" aria-hidden="true"></canvas>
+<p class="loading" aria-hidden="true" hidden></p><p class="attrib"></p>
 <div class="hud" aria-hidden="true">
   <div class="visor"></div><div class="scan"></div>
   <div class="hud-top"><div class="compass"><div class="compass-strip"></div></div><span class="hdg">HDG 000</span></div>

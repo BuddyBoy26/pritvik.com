@@ -30,21 +30,25 @@ async function loadCity() {
   const { createCity } = await import('./city');
   const chapters: Chapter[] = sections.map((s) => {
     const kind = s.classList.contains('hero') ? 'hero' : s.classList.contains('landmark') ? 'landmark' : s.classList.contains('interlude') ? 'interlude'
-      : s.id === 'research' ? 'research' : s.classList.contains('contact') ? 'contact' : 'wide';
-    return { id: s.id, kind, side: s.classList.contains('right') ? -1 : 1, tower: s.dataset.tower, label: $('h2', s)?.textContent || s.id };
+      : s.id === 'research' ? 'research' : s.id === 'achievements' ? 'achievements' : s.classList.contains('contact') ? 'contact' : 'wide';
+    return { id: s.id, kind, side: s.classList.contains('right') ? -1 : 1, label: $('h2', s)?.textContent || s.id };
   });
-  return createCity($<HTMLCanvasElement>('#city'), chapters, { mobile, reduced });
+  const load = $('.loading');
+  const c = await createCity($<HTMLCanvasElement>('#city'), chapters, { mobile, reduced, base: import.meta.env.BASE_URL, ionToken: import.meta.env.VITE_ION_TOKEN || '', ionAsset: site.ionAsset, onProgress: (f) => { load.hidden = f >= 1; load.textContent = `Loading New York ${Math.round(f * 100)}%`; } });
+  $('.attrib').textContent = c.attribution;
+  return c;
 }
 async function startCity() {
   if (starting) return; starting = true;
   try {
     city ??= await loadCity();
+    if (location.search.includes('debug')) (window as unknown as { __city: unknown }).__city = city;
     onScroll();
     const loop = (t: number) => { if (!flight || !city) return; city.frame(t); hud(); raf = requestAnimationFrame(loop); };
     cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
     requestAnimationFrame(() => root.classList.add('ready'));
   } catch (err) {
-    console.warn('3D disabled:', err); modeBtn.hidden = true; setMode(false);
+    console.warn('3D disabled:', err); $('.loading').hidden = true; modeBtn.hidden = true; setMode(false);
   } finally { starting = false; }
 }
 function stopCity() { cancelAnimationFrame(raf); root.classList.remove('ready'); }
@@ -62,7 +66,7 @@ function onScroll() {
   // ease into each waypoint so the camera holds while the panel is read
   const hold = f < 0.5 ? 0 : (f - 0.5) / 0.5;
   const eased = hold * hold * (3 - 2 * hold);
-  city.setProgress(i >= n - 1 ? 1 : (i + eased) / (n - 1));
+  city.setChapter(i, eased);
   current = i;
 }
 let current = 0;
