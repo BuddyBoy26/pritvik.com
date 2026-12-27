@@ -77,22 +77,12 @@ export function renderBody() {
   return `
 <a class="skip" href="#main">Skip to content</a>
 <canvas id="city" aria-hidden="true"></canvas>
-<p class="loading" aria-hidden="true" hidden></p><p class="attrib"></p>
-<div class="hud" aria-hidden="true">
-  <div class="visor"></div><div class="scan"></div>
-  <div class="hud-top"><div class="compass"><div class="compass-strip"></div></div><span class="hdg">HDG 000</span></div>
-  <div class="hud-left"><span class="lbl">ALT</span><b class="alt">0000</b><div class="tape"></div></div>
-  <div class="hud-right"><span class="lbl">SPD</span><b class="spd">000</b><span class="lbl">PWR</span><b class="pwr">100%</b></div>
-  <svg class="reticle" viewBox="-60 -60 120 120"><circle r="34" /><circle r="3" class="dot"/><path d="M-52 0h12M40 0h12M0 -52v12M0 40v12"/><path class="arc" d="M-24 -24 A34 34 0 0 1 24 -24"/></svg>
-  <div class="lock"><i></i><i></i><i></i><i></i><span class="lock-label"></span></div>
-  <div class="hud-bottom"><span class="callsign">${e(C.site.callsign)}</span><span class="sect">LAUNCH</span><span class="prog"><i></i></span></div>
-</div>
 <header class="topbar">
   <a class="brand" href="#launch" aria-label="${e(C.site.name)}, back to top"><span class="mark" aria-hidden="true">P</span><span class="brand-name">${e(C.site.name)}</span></a>
   <nav aria-label="Sections"><ul>
     <li><a href="#dawncore">Work</a></li><li><a href="#research">Research</a></li><li><a href="#achievements">Record</a></li><li><a href="#contact">Contact</a></li>
   </ul></nav>
-  <button type="button" class="mode" aria-pressed="true" hidden><span class="mode-dot" aria-hidden="true"></span><span class="mode-text">Flight on</span></button>
+  <button type="button" class="mode" aria-pressed="true" hidden><span class="mode-dot" aria-hidden="true"></span><span class="mode-text">Motion on</span></button>
 </header>
 <main id="main" tabindex="-1">
 <section class="chapter hero" id="launch" aria-labelledby="hero-h">
@@ -107,7 +97,7 @@ export function renderBody() {
 </section>
 ${C.featured.map((p, i) => landmark(p, i, 'Featured')).join('')}
 <section class="chapter interlude" id="builds" aria-labelledby="builds-h">
-  <div class="panel bare center"><p class="eyebrow">Second district</p><h2 id="builds-h">Things I have shipped</h2><p class="intro">Quant research, systems and client work. Fly on.</p></div>
+  <div class="panel bare center"><p class="eyebrow">Selected builds</p><h2 id="builds-h">Things I have shipped</h2><p class="intro">Quant research, systems and client work.</p></div>
 </section>
 ${C.builds.map((p, i) => landmark(p, i + 1, 'Build')).join('')}
 <section class="chapter wide" id="more" aria-labelledby="more-h">
@@ -139,7 +129,7 @@ ${research()}
 </section>
 <section class="chapter contact" id="contact" aria-labelledby="contact-h">
   <div class="panel">
-    <p class="kicker"><span class="tag">Comms</span>Contact</p>
+    <p class="kicker"><span class="tag">Contact</span></p>
     <h2 id="contact-h">${e(C.contact.title)}</h2>
     <p class="summary">${e(C.contact.lead)}</p>
     <form class="cform" action="${e(C.site.formEndpoint.replace('/ajax/', '/'))}" method="POST" novalidate>
@@ -160,7 +150,7 @@ ${research()}
       <div class="row full">
         <label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" required aria-describedby="f-msg-err"></textarea><p class="err" id="f-msg-err"></p>
       </div>
-      <div class="row full actions"><button class="btn" type="submit"><span>Send transmission</span></button><p class="fstatus" role="status" aria-live="polite"></p></div>
+      <div class="row full actions"><button class="btn" type="submit"><span>Send message</span></button><p class="fstatus" role="status" aria-live="polite"></p></div>
     </form>
     <p class="social">${C.site.social.map((s) => `<a href="${e(s.href)}" target="_blank" rel="noopener">${e(s.label)}<span class="sr-only"> (opens in a new tab)</span> ↗</a>`).join('')}</p>
   </div>

@@ -34,10 +34,6 @@ export const site = {
   // one-time activation email to that inbox. After activating, you can swap the address for
   // the random alias FormSubmit gives you so the address is not in the page source.
   formEndpoint: 'https://formsubmit.co/ajax/pritvikps26@gmail.com',
-  // Photo-real city: Google Photorealistic 3D Tiles through Cesium ion (free plan = personal, non-commercial).
-  // The Cesium ion token is read at build time from VITE_ION_TOKEN (put it in .env.local, which git ignores).
-  // Without a token the site uses the built-in open-data city instead.
-  ionAsset: '2275207',
   social: [
     { label: 'GitHub', href: 'https://github.com/BuddyBoy26' },
     // { label: 'LinkedIn', href: 'https://www.linkedin.com/in/<your-handle>' },
@@ -45,7 +41,7 @@ export const site = {
 };
 
 export const hero = {
-  eyebrow: 'Systems online · Dubai / Kharagpur',
+  eyebrow: 'Dubai · Kharagpur',
   lines: ['I build', 'systems that', 'run companies.'],
   intro:
     'Founder of DawnCore, an AI operating system for growing businesses. Dual-degree engineer at IIT Kharagpur. 187 research projects across company world models, commodity derivatives and carbon markets.',
@@ -54,7 +50,7 @@ export const hero = {
     { value: '33', label: 'DawnCore modules' },
     { value: '3,000+', label: 'automated tests' },
   ],
-  hint: 'Scroll to fly',
+  hint: 'Scroll',
 };
 
 // Big landmarks on the flight path.
@@ -241,7 +237,7 @@ export const skills = {
 };
 
 export const contact = {
-  title: 'Land here.',
+  title: 'Let’s talk.',
   lead: 'Building something, hiring, investing or just curious? Send a message and it reaches my inbox.',
   topics: ['Work together', 'DawnCore', 'Research', 'Hiring', 'Something else'],
   success: 'Message received. I will get back to you soon.',

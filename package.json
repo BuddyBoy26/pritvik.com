@@ -12,7 +12,6 @@
   "dependencies": {
     "@fontsource/cormorant-garamond": "^6.0.1",
     "@fontsource/jost": "^6.0.0",
-    "3d-tiles-renderer": "^0.5.5",
     "three": "^0.188.0"
   },
   "devDependencies": {

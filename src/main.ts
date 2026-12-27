@@ -1,6 +1,6 @@
 import './style.css';
 import { site, contact } from './content';
-import type { Chapter } from './city';
+import type { Chapter } from './sculpture';
 
 const root = document.documentElement;
 const $ = <T extends Element = HTMLElement>(s: string, el: ParentNode = document) => el.querySelector(s) as T;
@@ -18,8 +18,8 @@ const sections = $$<HTMLElement>('main > .chapter');
 function setMode(on: boolean) {
   flight = on; root.classList.toggle('no-flight', !on);
   modeBtn.setAttribute('aria-pressed', String(on));
-  $('.mode-text', modeBtn).textContent = on ? 'Flight on' : 'Flight off';
-  modeBtn.setAttribute('aria-label', on ? '3D flight is on. Turn it off' : '3D flight is off. Turn it on');
+  $('.mode-text', modeBtn).textContent = on ? 'Motion on' : 'Motion off';
+  modeBtn.setAttribute('aria-label', on ? '3D motion is on. Turn it off' : '3D motion is off. Turn it on');
   if (on) startCity(); else stopCity();
 }
 if (webgl) { modeBtn.hidden = false; modeBtn.addEventListener('click', () => { localStorage.setItem('flight', flight ? 'off' : 'on'); setMode(!flight); }); }
@@ -27,16 +27,13 @@ if (webgl) { modeBtn.hidden = false; modeBtn.addEventListener('click', () => { l
 // ---------- 3D city ----------
 let city: Awaited<ReturnType<typeof loadCity>> | null = null; let raf = 0; let starting = false;
 async function loadCity() {
-  const { createCity } = await import('./city');
+  const { createSculpture } = await import('./sculpture');
   const chapters: Chapter[] = sections.map((s) => {
     const kind = s.classList.contains('hero') ? 'hero' : s.classList.contains('landmark') ? 'landmark' : s.classList.contains('interlude') ? 'interlude'
       : s.id === 'research' ? 'research' : s.id === 'achievements' ? 'achievements' : s.classList.contains('contact') ? 'contact' : 'wide';
     return { id: s.id, kind, side: s.classList.contains('right') ? -1 : 1, label: $('h2', s)?.textContent || s.id };
   });
-  const load = $('.loading');
-  const c = await createCity($<HTMLCanvasElement>('#city'), chapters, { mobile, reduced, base: import.meta.env.BASE_URL, ionToken: import.meta.env.VITE_ION_TOKEN || '', ionAsset: site.ionAsset, onProgress: (f) => { load.hidden = f >= 1; load.textContent = `Loading New York ${Math.round(f * 100)}%`; } });
-  $('.attrib').textContent = c.attribution;
-  return c;
+  return createSculpture($<HTMLCanvasElement>('#city'), chapters, { mobile, reduced, base: import.meta.env.BASE_URL });
 }
 async function startCity() {
   if (starting) return; starting = true;
@@ -44,11 +41,11 @@ async function startCity() {
     city ??= await loadCity();
     if (location.search.includes('debug')) (window as unknown as { __city: unknown }).__city = city;
     onScroll();
-    const loop = (t: number) => { if (!flight || !city) return; city.frame(t); hud(); raf = requestAnimationFrame(loop); };
+    const loop = (t: number) => { if (!flight || !city) return; city.frame(t); raf = requestAnimationFrame(loop); };
     cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
     requestAnimationFrame(() => root.classList.add('ready'));
   } catch (err) {
-    console.warn('3D disabled:', err); $('.loading').hidden = true; modeBtn.hidden = true; setMode(false);
+    console.warn('3D disabled:', err); modeBtn.hidden = true; setMode(false);
   } finally { starting = false; }
 }
 function stopCity() { cancelAnimationFrame(raf); root.classList.remove('ready'); }
@@ -64,44 +61,14 @@ function onScroll() {
   const span = (i < n - 1 ? tops[i + 1] : document.documentElement.scrollHeight) - tops[i];
   const f = Math.min(1, Math.max(0, (y - tops[i]) / Math.max(span, 1)));
   // ease into each waypoint so the camera holds while the panel is read
-  const hold = f < 0.5 ? 0 : (f - 0.5) / 0.5;
+  const hold = f < 0.35 ? 0 : (f - 0.35) / 0.65;
   const eased = hold * hold * (3 - 2 * hold);
   city.setChapter(i, eased);
-  current = i;
 }
-let current = 0;
 addEventListener('scroll', onScroll, { passive: true });
 addEventListener('resize', () => { measure(); city?.resize(); onScroll(); });
 addEventListener('pointermove', (e) => city?.setPointer(e.clientX / innerWidth * 2 - 1, e.clientY / innerHeight * 2 - 1), { passive: true });
 new ResizeObserver(() => { measure(); onScroll(); }).observe($('main'));
-
-// ---------- HUD ----------
-const H = { alt: $('.alt'), spd: $('.spd'), hdg: $('.hdg'), strip: $('.compass-strip'), sect: $('.sect'), prog: $('.prog i'), lock: $('.lock'), label: $('.lock-label'), pwr: $('.pwr') };
-const names = sections.map((s) => ($('h2', s)?.textContent || ($('h1', s) ? 'Launch' : s.id)).toUpperCase());
-names[0] = 'LAUNCH';
-let lastHud = 0;
-function hud() {
-  if (!city) return; const now = performance.now(); const s = city.state;
-  const lm = city.landmarks[current];
-  if (lm) {
-    const top = lm.pos.clone(); top.y = Math.min(lm.top * 0.62, s.alt + 25);
-    const p = city.project(top);
-    const size = Math.max(70, Math.min(220, 26000 / p.dist));
-    if (!p.behind && p.x > -100 && p.x < innerWidth + 100) {
-      H.lock.classList.add('on');
-      H.lock.style.transform = `translate(${p.x - size / 2}px, ${p.y - size / 2}px)`;
-      H.lock.style.width = H.lock.style.height = `${size}px`;
-      H.label.textContent = `TGT · ${lm.label.toUpperCase()} · ${Math.round(p.dist)}M`;
-    } else H.lock.classList.remove('on');
-  } else H.lock.classList.remove('on');
-  if (now - lastHud < 90) return; lastHud = now;
-  H.alt.textContent = String(Math.round(s.alt * 3.28)).padStart(4, '0');
-  H.spd.textContent = String(Math.round(s.speed * 1.94)).padStart(3, '0');
-  H.hdg.textContent = `HDG ${String(Math.round(s.heading)).padStart(3, '0')}`;
-  H.strip.style.transform = `translateX(${-(s.heading / 360) * 75}%)`;
-  H.sect.textContent = names[current] || '';
-  H.prog.style.width = `${Math.round(s.u * 100)}%`;
-}
 
 // panels fade in as you arrive
 const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && e.target.classList.add('in')), { threshold: 0.25 });
