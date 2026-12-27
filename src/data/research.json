@@ -1,0 +1,1872 @@
+[
+ {
+  "track": "AI for Companies",
+  "group": "Making and testing simulated companies",
+  "code": "D1",
+  "title": "Synthetic enterprise research environment",
+  "finding": "The simulated company rebuilds identically and 7,560 checks pass; late-payment cash ranges still hold only 43% of outcomes against a 90% aim.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Making and testing simulated companies",
+  "code": "W17",
+  "title": "Generative simulation of synthetic companies",
+  "finding": "The company generator matches its settings in 18 of 18 checks and 33 of 33 pairs of draws.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Making and testing simulated companies",
+  "code": "W38",
+  "title": "Point-in-time enterprise state reconstruction",
+  "finding": "An index gives exactly the answers of a full scan about what was known on any past date, about 2,400 times faster.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Making and testing simulated companies",
+  "code": "W14",
+  "title": "Corporate state tokenization",
+  "finding": "After 5 days of records, a model trained elsewhere reads a company whose software it never saw as well as if a person had matched every name.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Making and testing simulated companies",
+  "code": "W35",
+  "title": "Benchmarking corporate world models",
+  "finding": "On companies never seen before, a pretrained table network with trees for invoices avoids 30% of the baseline’s loss.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Making and testing simulated companies",
+  "code": "F12",
+  "title": "Corporate World Model Benchmark",
+  "finding": "On real accounts, giving each question its own mix of three models avoids 22.8% of the baseline’s loss, against 21.0% for the earlier best.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Making and testing simulated companies",
+  "code": "W47",
+  "title": "A benchmark for agents that make business decisions",
+  "finding": "A newer small language model got 33 of 50 office tasks right, against 19 for the best of the first round.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "D2",
+  "title": "Enterprise state and dynamics engine",
+  "finding": "Practice on damaged records, not the network, makes a forecast hold up when records are late or missing.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "W1",
+  "title": "Estimating a company’s hidden state and rolling it forward",
+  "finding": "A learned hidden state mixed with boosted trees forecasts cash 14 days ahead 7% better than the trees alone.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "W18",
+  "title": "Learning company behaviour from records without labels",
+  "finding": "A small pretrained network adds almost nothing; a rule, boosted trees and a ready-made table model mixed are best.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "W43",
+  "title": "Learning how orders become cash before learning from labels",
+  "finding": "Next-step prediction is the best pretraining, but its gain vanishes once a ready-made table model joins.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "W36",
+  "title": "Learning enterprise world models from business event logs",
+  "finding": "Letting the forecast see how busy the company is cuts its loss by 23% at a typical simulated company, 3% on real loan files.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "W13",
+  "title": "Joint-embedding prediction for company events",
+  "finding": "JEPA alone loses to simple hand-made features; beside them it cuts the loss by 0.6% to 3%.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "W12",
+  "title": "Diffusion futures for company cash",
+  "finding": "A diffusion model of whole quarters beats a week-by-week model by 25% on flows and 11% on cash.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "W15",
+  "title": "Neural differential equations for company dynamics",
+  "finding": "A mixture of trees and networks forecasts unpaid balances best, about 6% better than trees.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "W32",
+  "title": "How much history does a company model need?",
+  "finding": "A week of history is enough to forecast unfinished jobs and four weeks for cash.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "W34",
+  "title": "Forecast ranges that keep their promise, and when to withhold one",
+  "finding": "Ranges corrected on other companies fail when conditions change (80% instead of 90%); mixing in the company’s own recent misses restores 90%.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Seeing the state of a company and forecasting it",
+  "code": "W44",
+  "title": "Forecasting when records are missing or late",
+  "finding": "After five silent days, a forecast from the last day heard errs by 0.7 business days, as good as a model that practised blackouts.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "D3",
+  "title": "Compositional enterprise world model",
+  "finding": "The joined company forecasts late loads with less than half the error of the best separate stages (4.8 against 11.6 points).",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "F11",
+  "title": "Enterprise operations world model",
+  "finding": "Planning the whole company together makes an incident 22% cheaper than managers who each see only their own department.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "W4",
+  "title": "Hierarchical enterprise simulator",
+  "finding": "Linking departments cuts the weekly forecast error after an incident to about a quarter of what separate departments get.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "W25",
+  "title": "Workforce dynamics simulator",
+  "finding": "78% of short shifts had enough people but not the right skills.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "W8",
+  "title": "Supply disruption propagation model",
+  "finding": "A forecast that follows the supply network misses by 3.8 late orders per site and week, one that looks at each site alone by 5.3.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "W37",
+  "title": "Compositional trip-to-cash forecasting",
+  "finding": "Chaining the stages dates payments best at simulated companies; on two real logs, dates are better or equal but totals show no clear gain.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "W39",
+  "title": "Operational disruption propagation",
+  "finding": "After a truck breakdown only 7% of the delay falls on the loads it carried.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "W41",
+  "title": "Uncertainty propagation across linked processes",
+  "finding": "Shared events lift 90% cash ranges from holding 45% to 87% in simulated companies.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "HR",
+  "title": "Workforce capacity and training",
+  "finding": "Following cohorts of new staff misses the week the work is covered by 4.2 weeks, counting heads by 8.4.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "Production",
+  "title": "Factory response to downtime",
+  "finding": "A learned forecast with factory rules is as good as re-running the line.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "Service",
+  "title": "workload shifts",
+  "finding": "In a surge a simple queue rule is as good as any model.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Following a delay through operations",
+  "code": "Fulfilment",
+  "title": "Order fulfilment under supplier disruption",
+  "finding": "A linear programme over many futures costs 7% less than trying a list of plans, and 42% less than waiting.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "D4",
+  "title": "Enterprise decision intelligence engine",
+  "finding": "Planning each morning against sampled later requests earns 87% of the possible, against 69% with central rules.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "F2",
+  "title": "Autonomous corporate strategist",
+  "finding": "Planning again every quarter leads, and networks taught by the planner match it in a fraction of the time.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W2",
+  "title": "Counterfactual simulation of corporate decisions",
+  "finding": "A company can learn from its own quotes how customers react to late deliveries; rules built on it earn AED 1,209 more in 28 days.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W9",
+  "title": "Learning a dispatch strategy inside a learned model",
+  "finding": "A dispatch policy trained inside a learned model earns about as much as slow planning, in a thousandth of the time.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W19",
+  "title": "Capital allocation simulator",
+  "finding": "Ranking projects by value per dirham and keeping a cash floor earns nearly as much as a full search.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W20",
+  "title": "Learning allocation decisions from past records alone",
+  "finding": "Learning from old decisions pays when the records cover all options.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W21",
+  "title": "AI CFO with rolling plans",
+  "finding": "A cash plan remade every week earns about AED 20,000 a year more than a good rule that borrows for approved investments.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W22",
+  "title": "Strategy search with decision trees",
+  "finding": "Imagining 64 futures instead of 16 adds more to a dispatch decision than tree search does.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W24",
+  "title": "Corporate pricing strategy simulation",
+  "finding": "Pricing with an exact value for each truck hour adds AED 143 a day to a rule that keeps learning when trucks are scarce.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W26",
+  "title": "Liquidity management with reinforcement learning",
+  "finding": "A cash rule on a boosted-tree forecast costs 4% less a year than the best simple rule, but loses when all customers pay late.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W31",
+  "title": "Hierarchical multi-agent company governance",
+  "finding": "Departments that warn each other of bad news reach 98% of the best plan even if sales exaggerates.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W40",
+  "title": "Enterprise decision replay and policy evaluation",
+  "finding": "A habit that costs little once can cost 7% of margin as a standing rule.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W42",
+  "title": "Resource-constrained multi-agent enterprise planning",
+  "finding": "Planning all desks together earns 86.8% of the possible, against 47.5% when each desk plans alone.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W48",
+  "title": "Revenue leakage detection using learned process dynamics",
+  "finding": "A learned ranking recovers 88% of what perfect knowledge would from missed bills; on one real company at best 45% of suspicions held.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W49",
+  "title": "Enterprise process discovery using temporal graph learning",
+  "finding": "A graph network rebuilds unseen simulated processes best (0.95 of 1); on real logs simple counting is steadier.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Choosing what to do",
+  "code": "W50",
+  "title": "Measuring the economic value of AI recommendations",
+  "finding": "Counting all cash after a reminder suggests AED 1,151 per 1,000 invoiced; the true effect is about a loss of 1.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Markets with many companies",
+  "code": "F3",
+  "title": "Artificial economy simulator",
+  "finding": "Linked credit and supply add 14 failures after a shock, against 3 for credit links alone and 6 for supply links alone.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Markets with many companies",
+  "code": "W3",
+  "title": "Multi-agent world models of competing firms",
+  "finding": "Two self-learning pricing programs settle near the profit of a joint monopoly (0.88 of the way).",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Markets with many companies",
+  "code": "W27",
+  "title": "Graph-based world models of corporate ecosystems",
+  "finding": "Mending gaps in supplier records lifts a network model’s average precision from 0.69 to 0.78, and to 0.83 with ten chosen calls.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Markets with many companies",
+  "code": "W28",
+  "title": "Corporate contagion and systemic risk simulation",
+  "finding": "Shared cost rises and unpaid debts together cause 19 defaults, against 4.7 and 3.0 for each alone.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Markets with many companies",
+  "code": "W30",
+  "title": "Agent-based artificial economy with learning firms",
+  "finding": "Firms run by a small neural network earn AED 17,000 to 18,000 each against 5,000 to 12,000 for a trained table.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Finance",
+  "code": "F10",
+  "title": "Corporate financial digital twin",
+  "finding": "In one traceable ledger, a learned change refitted each January removes 36% of the error in cash a year ahead.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Finance",
+  "code": "W5",
+  "title": "Financial statement generation through world models",
+  "finding": "One linked set of books mixed from eight models always balances, with 24% less error than repeating last year one quarter ahead.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Finance",
+  "code": "W6",
+  "title": "Bankruptcy dynamics",
+  "finding": "Notices such as late reports and defaults lift average precision a year ahead from 0.104 to 0.167.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Finance",
+  "code": "W7",
+  "title": "Guidance extraction",
+  "finding": "A learned reader finds 85% of the spending plans spoken in earnings calls, up from 75% with rules.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Finance",
+  "code": "W16",
+  "title": "Accounting rules inside a neural network",
+  "finding": "Boosted trees that practise on planted errors find 73% of wrong numbers in real filings, against 58% for bookkeeping rules.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Finance",
+  "code": "W23",
+  "title": "Mergers and acquisitions world model",
+  "finding": "After a takeover, booking the price cuts the error in debt to assets a year later from 10.1 to 8.3 points.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Finance",
+  "code": "W29",
+  "title": "Macro stress transmission",
+  "finding": "Reading each company’s habits better cut the profit error from 2.28% to 1.23% of sales.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Finance",
+  "code": "W33",
+  "title": "Private-company data",
+  "finding": "When a company publishes little, training on reports hidden in the same ways cuts the revenue error from 44% to 38% of assets.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Finance",
+  "code": "R1",
+  "title": "From investment plans to cash balances",
+  "finding": "A pretrained table model cuts the error in the spending forecast to 27% below a forecast without the plan; the plan adds nothing to cash.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Learning across companies",
+  "code": "D5",
+  "title": "Transferable enterprise world models",
+  "finding": "Blending own and shared models by their recent record is the best rule on average.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Learning across companies",
+  "code": "F1",
+  "title": "Corporate world model engine",
+  "finding": "One engine with exchangeable encoders matches separate boosted trees and never breaks the books.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Learning across companies",
+  "code": "W10",
+  "title": "How much history does a model need at a new company?",
+  "finding": "A shared model usually beats 120 days of a company’s own data from the first day.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Learning across companies",
+  "code": "W11",
+  "title": "A foundation model for companies",
+  "finding": "A network that reads 128 records, averaged with boosted trees, beats the trees on all three questions.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Learning across companies",
+  "code": "W45",
+  "title": "Learning across companies without sharing their data",
+  "finding": "With a strong privacy promise, sharing among 960 companies improves queue forecasts only.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "AI for Companies",
+  "group": "Learning across companies",
+  "code": "W46",
+  "title": "Noticing when a company model has gone stale",
+  "finding": "A shared model with its level shifted every four weeks needed no refits and beat a company’s own best refitted model.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "F4",
+  "title": "Commodity derivatives pricing library",
+  "finding": "One contract can be priced under eight kinds of price model by ten solvers without its terms ever changing.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "C18",
+  "title": "Commodity volatility surface reconstruction",
+  "finding": "A small jump model fitted to each expiry rebuilds hidden quotes best, to 0.48 volatility points.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "C5",
+  "title": "Regime-switching commodity option pricing",
+  "finding": "Where two regimes truly exist, a regime-aware fit prices never-quoted strikes to 0.38 volatility points, against 2.9 for one volatility.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "C13",
+  "title": "Jump models for commodity derivatives",
+  "finding": "Weighting four models by how well they explain near strikes prices far ones to 0.7 volatility points, against 0.9 for the best single model.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "C11",
+  "title": "Rough volatility for commodity options",
+  "finding": "Mean-reverting rough volatility prices unseen expiries best over 50 simulated markets: 0.22 volatility points against 0.35 for the standard model.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "C12",
+  "title": "Fractional Brownian motion in commodity volatility",
+  "finding": "The usual roughness estimate gives H near 0 for any daily series, even when the true value is 0.5.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "C3",
+  "title": "Neural futures curves",
+  "finding": "On contracts without option quotes, a simple curve does as well as learned volatilities, in seconds instead of minutes.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "C14",
+  "title": "Deep BSDE hedging for many products",
+  "finding": "Networks price options on 1 to 100 products within 0.11%, but a two-part basket formula hedges as well without training.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "C15",
+  "title": "Physics-informed networks for option pricing",
+  "finding": "Solving the last layer of a random network in one step prices options to 0.000004% of the strike in half a second.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "C16",
+  "title": "Neural calibration of commodity options",
+  "finding": "Small networks calibrate a rough volatility model in under a second, as exactly as its own solver does in 19.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Pricing commodity claims",
+  "code": "C19",
+  "title": "Multi-commodity basket options",
+  "finding": "Ignoring correlation prices fuel baskets 22% too low and a refining margin 108% too high.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "F5",
+  "title": "Industrial commodity risk engine",
+  "finding": "Contract rights, store and hedges in one set of books cut the worst years from 18.8 to 16.6 months of cost.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "P1",
+  "title": "Procurement hedging under demand and basis risk",
+  "finding": "Futures for the expected need remove about four fifths of the tail cost.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C2",
+  "title": "Optimal raw material procurement using commodity derivatives",
+  "finding": "Fixed contracts for about two thirds of need plus calls cut tail cost by about a third, at the same average cost.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C1",
+  "title": "Deep hedging of commodity price risk",
+  "finding": "On simulated prices a network cuts tail cost by 10% below the best tuned rolling hedge.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "P2",
+  "title": "Storage value under changing futures curves",
+  "finding": "Solving the fixed schedule again each month earns almost the full value of flexibility.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C8",
+  "title": "Real options valuation of commodity storage",
+  "finding": "On a flat curve all of a store’s value is flexibility.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "P3",
+  "title": "Cross-hedging an input without a liquid contract",
+  "finding": "Heating oil futures bought one for one protect jet fuel as well as any basket.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C7",
+  "title": "Cross-hedging for commodities without liquid futures markets",
+  "finding": "For 16 materials without deep futures, a shrunk long-only basket removes 12% of the variance three months ahead.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C4",
+  "title": "Weather and the price risk of maize",
+  "finding": "Unknown summer weather adds about 20% to an at-the-money maize call.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C20",
+  "title": "Optimal exercise of commodity swing options",
+  "finding": "The best rule beats greedy exercise by 18% in simulation, but on 17 real gas years it did not beat greedy.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C34",
+  "title": "Hedging grain and its voyage together",
+  "finding": "Hedge the grain first, then the voyage: freight futures cut the worst 5% of delivered cost by another 23%.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C35",
+  "title": "What a contract clause is worth",
+  "finding": "Four clauses together are worth 6.9% of the price, though bought one by one they would cost 11.7%.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C29",
+  "title": "Commodity portfolios for wrong scenarios",
+  "finding": "A robust mix beats the sample optimum on 32 years of prices, but on 19 goods kept aside it loses to inverse volatility.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C31",
+  "title": "LNG cargo routing with hedges",
+  "finding": "Choosing the port again before each loading earned about 12% more than one plan for the season.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C32",
+  "title": "Refinery margin optimisation and crack hedging",
+  "finding": "On 135 real months, changing the crude slate with prices adds USD 0.83 a barrel.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Buying materials and running plants",
+  "code": "C33",
+  "title": "Battery storage with derivatives",
+  "finding": "A swap on the daily gap between dear and cheap hours removes most of a battery’s income risk.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C17",
+  "title": "Reading the convenience yield from futures curves",
+  "finding": "The two-factor filter finds the hidden yield when its model is true, but loses to a straight line on real Chinese curves.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C6",
+  "title": "Forecasting the shape of futures curves",
+  "finding": "No forecaster of the first study beat no change.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C27",
+  "title": "Market regimes from daily commodity records",
+  "finding": "Regimes beat a single fixed distribution but not the plain weighted-variance rule.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C28",
+  "title": "Transformer forecasting across commodity curves",
+  "finding": "The transformer does not beat each market’s own past range.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C30",
+  "title": "Commodity risk factors: autoencoder against principal components",
+  "finding": "The network finds no better factors than principal components on real markets.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C10",
+  "title": "Coherent scenarios for futures and options",
+  "finding": "One scenario in five held an impossible option surface before repair and none after.",
+  "status": "Partial",
+  "note": "option surfaces tested on simulated markets only",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C9",
+  "title": "Supply shocks and commodity derivatives",
+  "finding": "Affected futures moved 2.2 times their usual two-day move.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C22",
+  "title": "Machine learning calendar-spread trading",
+  "finding": "After costs, no calendar-spread strategy in 50 Chinese futures earned a gain clear of zero from 2018 to 2026.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C23",
+  "title": "Commodity risk premia and factor models",
+  "finding": "Carry and basis momentum gained about 9% a year after costs in Chinese futures, but no factor is significant from 2021 on.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C21",
+  "title": "Statistical arbitrage with graph neural networks",
+  "finding": "A graph network on fifty Chinese futures earns no more with true links than with shuffled ones.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C24",
+  "title": "Point-in-time alternative data for commodity signals",
+  "finding": "Airport temperatures explain 72% of unusual changes in stored gas, but add nothing to next week’s gas price forecast.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C25",
+  "title": "Hawkes processes for commodity market microstructure",
+  "finding": "Self-exciting event models beat any Poisson model in four markets and cut trade forecast error by 28% to 44%.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Futures curves, forecasts and trading",
+  "code": "C26",
+  "title": "Optimal execution under volume and time constraints",
+  "finding": "On 25 test days of real order books, waiting at the best price first beats crossing the spread in all four markets.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "F6",
+  "title": "Carbon credit intelligence platform",
+  "finding": "On 265 graded projects, evidence guesses an independent grade within 0.88 steps, financial records 1.12, and joining both adds nothing.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "P6",
+  "title": "Credit issuance and delivery forecasting",
+  "finding": "On real registry data, a survival forecast expected 72% of listed projects to issue within three years, and 79% did.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "P4",
+  "title": "Risk-adjusted valuation of voluntary carbon credits",
+  "finding": "On 7,866 real repeat orders, 50% of the average order arrived.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E4",
+  "title": "Prices of voluntary carbon credits from project attributes",
+  "finding": "On 1,213 real blockchain sales, yesterday’s price of the best eligible pool is off by 3%, against 18% for boosted trees.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E5",
+  "title": "Permanence and reversal risk of forest carbon credits",
+  "finding": "On 68 real projects and 35 years of burn maps, an average of three fire models beats one rate for all by 19%.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E8",
+  "title": "Screening credit sales for unusual prices",
+  "finding": "Reviewing the 10% most unusual sales finds 99% of planted pricing mistakes.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E22",
+  "title": "Credit integrity graph",
+  "finding": "Trees and a graph network each find 94% of planted false auditors in their top 10%, but fail on new patterns.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E23",
+  "title": "Additionality of forest projects",
+  "finding": "21 of 71 real avoided-deforestation projects lost clearly less forest than similar forest, against about 10 expected by chance.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E19",
+  "title": "Satellite checks",
+  "finding": "Two averaged classifiers find 50% of lost forest, clearly better than a published loss map.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E25",
+  "title": "Evidence scorecard",
+  "finding": "On 265 graded projects, joining four sources is no more accurate than the project description alone.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E20",
+  "title": "Greenwashing detection: company climate claims against plant records",
+  "finding": "Recalculating the base year for plants bought and sold cuts false alarms from 37% to 1% in the experiment.",
+  "status": "Partial",
+  "note": "US direct emissions only; sentences labelled by the AI that built it",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E14",
+  "title": "Carbon credit insurance pricing",
+  "finding": "Causes shared by many projects double the premium for insuring carbon credits, from 5.9% to 12.5% of their value.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E16",
+  "title": "Buying a mix of credits",
+  "finding": "Ranking credits by price per expected valid tonne keeps half its volume in the worst 5% of futures.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E34",
+  "title": "Buying credits for a net zero target",
+  "finding": "Buying credits year by year misses a net zero target in 72% of simulated futures.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E18",
+  "title": "Carbon credit project financing under uncertainty",
+  "finding": "79% of loans with fixed dates default, against 45% when payments follow issuance.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Voluntary carbon credits",
+  "code": "E15",
+  "title": "Carbon-linked structured financial products",
+  "finding": "The linked payments are worth 0.55 a year per 100, but 0.27 to 0.79 once emissions risk is priced.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E1",
+  "title": "Carbon allowance price dynamics",
+  "finding": "On real EU auctions, changing volatility with heavy tails forecast best of six models.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "P5",
+  "title": "Compliance allowance banking under policy uncertainty",
+  "finding": "With limited yearly spending, buying early cut the worst 5% of costs by about 40%.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E3",
+  "title": "Optimal carbon allowance banking strategies",
+  "finding": "With limited money, buying the same amount at every date cut mean cost by about 6% against buying at surrender.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E12",
+  "title": "Carbon futures term structure modelling",
+  "finding": "A filter with a step at the end of the trading phase cut the error of unquoted late contracts by about a fifth where such a premium exists.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E11",
+  "title": "Carbon option pricing under jump diffusion",
+  "finding": "Jumps make a one-week far call worth 4 to 14 times its diffusion price, but only a few cents at most.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E2",
+  "title": "Carbon derivatives pricing under regulatory uncertainty",
+  "finding": "With assumed chances for the pending EU reform, a three-month at-the-money option costs 20% more than under fixed rules.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E13",
+  "title": "Risk premium in carbon futures",
+  "finding": "Holding EU allowances with borrowed money gained 27% a year on average from 2013 to 2026, nearly all of it in 2018 to 2021.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E6",
+  "title": "Price discovery between spot and futures",
+  "finding": "Taking the last quote on a clock makes the busier futures market look like the leader even when both react at once.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E21",
+  "title": "Policy news and the allowance price",
+  "finding": "After news with a direction, the next EU auction moved its way by 0.41 usual moves (95% range 0.10 to 0.72).",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E24",
+  "title": "Corporate emissions from financial statements",
+  "finding": "For unseen companies, scope 1 estimates are off by a factor of 3.2, against 4.8 for sector medians.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E33",
+  "title": "Carbon prices and default risk",
+  "finding": "At USD 100 a tonne with half passed on, 27% of 470 exposed listed companies would not cover their interest, against 20% today.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E7",
+  "title": "Carbon pricing and corporate investment",
+  "finding": "Companies with plants in California invested 0.12 points of assets less after 2013 (95% range -0.85 to +0.62).",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E17",
+  "title": "Real options valuation of carbon capture",
+  "finding": "For a simulated cement kiln, carbon capture pays from about EUR 78 a tonne but beats waiting only from about 124.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Emission allowances",
+  "code": "E35",
+  "title": "Carbon market systemic risk and financial contagion",
+  "finding": "With banks as they are, a carbon price of USD 100 adds lender losses but no second round.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "F7",
+  "title": "Carbon market simulator",
+  "finding": "Supply rules change price and the timing of emissions, while free units and auction format only move money, until firms run short of cash.",
+  "status": "Done",
+  "note": "",
+  "feature": true
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "E9",
+  "title": "Agent-based simulation of a carbon market",
+  "finding": "A carbon market needs planners who judge how scarce permits will be.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "E27",
+  "title": "Carbon market auction design using game theory",
+  "finding": "Strategic bidding costs the seller about a sixth of revenue with one price.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "E10",
+  "title": "Optimal design of carbon market stability mechanisms",
+  "finding": "A price corridor steadies prices more than a quantity reserve, and both together do best.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "E26",
+  "title": "Optimal carbon tax versus emissions trading",
+  "finding": "The tax loses less than the cap until damage is about as steep as the cost of cutting.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "E30",
+  "title": "Dynamic carbon allowance allocation using reinforcement learning",
+  "finding": "A learned policy that moves the limits of a price corridor once a year is best.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "E32",
+  "title": "Modelling India’s intensity-based carbon market",
+  "finding": "India’s prices depend on targets after 2027 and just as much on how fast plants improve anyway.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "E31",
+  "title": "Linked carbon markets with exchange limits",
+  "finding": "A 5% import limit gives about half of the saving of a full link and keeps out shocks from abroad.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "E28",
+  "title": "Carbon leakage and international trade simulation",
+  "finding": "A carbon price alone leaks 35% of the home cut in the default market.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "E29",
+  "title": "Economy-wide model with carbon revenue recycling",
+  "finding": "At EUR 100 a tonne, an equal rebate leaves the lower 40% better off.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "X9",
+  "title": "Carbon border adjustment and commodity trade risk",
+  "finding": "With real EU rules and made-up steel mills, the border charge leaves supplier choice unchanged before 2029.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "X24",
+  "title": "Carbon-aware global supply chain network design",
+  "finding": "Planning for wider spreads costs nothing in normal times and takes about USD 106 million off bad years.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "X32",
+  "title": "Climate scenario generation using generative AI",
+  "finding": "With many training paths a flow model comes closer to the true futures than resampling the past.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon policy",
+  "code": "X31",
+  "title": "Network-based systemic risk in energy and carbon markets",
+  "finding": "On real US futures positions, forced sales add about 1% to losses.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "F9",
+  "title": "Integrated commodity and carbon risk engine",
+  "finding": "On one ledger and credit line, a learned network beats the best fixed hedge by about 1%.",
+  "status": "Partial",
+  "note": "simulated prices and plant",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X7",
+  "title": "Joint scenarios for energy and carbon prices",
+  "finding": "Common scenario models fail when the gas and carbon link reverses.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "P7",
+  "title": "Joint hedging of fuel and emissions costs",
+  "finding": "Hedging gas and allowances together barely beats hedging them apart.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X1",
+  "title": "Joint hedging of commodity and carbon price risk",
+  "finding": "Choosing gas and allowance hedges together did no better than choosing them apart.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X33",
+  "title": "Dynamic margin management for energy and carbon portfolios",
+  "finding": "Sizing the hedge by the money left halves the tail loss on a short credit line.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "R2",
+  "title": "Which hedge gets funded? Gas and EU allowance hedging under a shared liquidity constraint",
+  "finding": "With a reserve, fund the hedge that removes more risk for each euro it ties up.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X4",
+  "title": "Cross-hedging carbon risk using energy derivatives",
+  "finding": "Energy futures remove about a quarter of allowance price variance and add risk when the link breaks.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X29",
+  "title": "Distributionally robust commodity and carbon hedging",
+  "finding": "With few scenarios, a hedge that trusts scenarios only as they grow beats the robust one.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X30",
+  "title": "Tail-risk transmission between carbon and commodity markets",
+  "finding": "A Gaussian copula misses most joint extremes.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X10",
+  "title": "Deep hedging of carbon-intensive industrial portfolios",
+  "finding": "A trained network beats the best fixed hedge by about 1% of tail cost, with fewer forced sales.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X17",
+  "title": "Multi-asset energy and carbon derivatives using neural SDEs",
+  "finding": "Five small networks mixed with GARCH describe new days slightly better than one network.",
+  "status": "Partial",
+  "note": "simulated market only",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X34",
+  "title": "Bayesian portfolio optimization of commodity and carbon futures",
+  "finding": "Distrusting past average returns cuts tail loss by about 1.2 points a month.",
+  "status": "Partial",
+  "note": "real test rests on 84 months of three markets",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X35",
+  "title": "Industrial earnings-at-risk under commodity and carbon shocks",
+  "finding": "Adding up each driver’s risk overstates yearly earnings-at-risk by 37%.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X25",
+  "title": "Joint optimization of renewable energy PPAs and carbon hedging",
+  "finding": "Green contracts for a full year of energy match about 70% of the hours, and 79% with a battery.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X12",
+  "title": "Transition announcements and futures curves",
+  "finding": "No carbon-heavy group reacts consistently to nine transition announcements.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X3",
+  "title": "The premium for certified low-emissions material",
+  "finding": "Raw prices put the green steel premium at 16% when it is 9.5%.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Carbon and fuel risk together",
+  "code": "X14",
+  "title": "A futures contract on low-emission steel",
+  "finding": "A green steel future hedges very clean steel better, but only if more than about ten certified lots trade a month.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "F8",
+  "title": "Industrial decarbonisation engine",
+  "finding": "Deciding on equipment and operations together gains EUR 55 million over changing nothing in a made-up works, against 29 million with fixed habits.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "P9",
+  "title": "Real options for industrial decarbonisation",
+  "finding": "At gas of EUR 40, a heat pump has a positive NPV from a carbon price of EUR 52, but buying beats waiting only from EUR 166.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "P8",
+  "title": "Carbon-adjusted commodity options",
+  "finding": "For the same premium, one option on commodity plus carbon cost leaves the worst 5% cheaper than separate calls.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X2",
+  "title": "Combined commodity-plus-carbon option pricing",
+  "finding": "On 398 real three-month deals, one combined option kept the worst tenth 3.0 points of cost below the best mix of separate calls.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X6",
+  "title": "Carbon-commodity spread options",
+  "finding": "One put on the producer’s margin protects far better than separate options: 2.8 against 4.9 dollars a barrel in the worst tenth.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X8",
+  "title": "Decarbonisation options with several technologies",
+  "finding": "With three cleaner boilers on offer, the one whose fuel does not follow gas and carbon wins.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X22",
+  "title": "Optimal fuel switching under carbon price uncertainty",
+  "finding": "Changing fuel with prices saves far more than looking ahead does.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X5",
+  "title": "Carbon-inclusive commodity procurement optimisation",
+  "finding": "Leaving the carbon charge out raised the steel bill by 11% and nearly doubled emissions.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X11",
+  "title": "Carbon-constrained commodity inventory management",
+  "finding": "A depot can cut transport and heating emissions by 70% for about 3% more cost if it plans for the budget.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X21",
+  "title": "Carbon-aware steel production and hedging",
+  "finding": "A mill that sets its furnace rate every quarter from last month’s margin beats any yearly plan.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X23",
+  "title": "Green hydrogen: when to invest and how to buy power",
+  "finding": "At a EUR 2 per kg premium an order today loses about EUR 80 million, yet the right to order later is worth 45 million.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X27",
+  "title": "Fuel inventory and emission allowances planned together",
+  "finding": "One desk for fuel and allowances is worth EUR 2.3 million over three years to a plant without credit, nothing with a EUR 15 million line.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X26",
+  "title": "Refinery planning under an emission limit",
+  "finding": "A limit at 80% of past emissions costs a model refinery about USD 61 million a year.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X28",
+  "title": "Carbon-aware shipping and fuel hedging",
+  "finding": "At USD 90 a tonne the allowance price moves the ship from the Cape to Suez, saving about USD 55 thousand a trip.",
+  "status": "Partial",
+  "note": "canal cost chosen near break-even",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X13",
+  "title": "Carbon-adjusted Asian commodity options",
+  "finding": "One cap on average fuel plus allowance cost is 27% cheaper than two separate caps.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X15",
+  "title": "Carbon-linked commodity swaps",
+  "finding": "A combined swap removes all price risk only if the plant buys allowances on the swap’s own dates.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X16",
+  "title": "Carbon-adjusted crack spread options",
+  "finding": "A floor that ignores carbon leaves the refinery about USD 2 a barrel short of its level.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X18",
+  "title": "Carbon-adjusted swing options",
+  "finding": "Tracking emissions beside volume adds 2% in the standard case and up to 10% when lots differ widely.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X19",
+  "title": "Weather, energy and carbon hybrid",
+  "finding": "One contract on cold and dear months together leaves a heating company EUR 283,000 short in the worst 5%, against 435,000 with separate options.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ },
+ {
+  "track": "Commodities and Carbon",
+  "group": "Industry, trade and combined contracts",
+  "code": "X20",
+  "title": "Clean spark spread options with uncertain efficiency",
+  "finding": "In records of 758 real US units, load and noise move efficiency by about 2%.",
+  "status": "Done",
+  "note": "",
+  "feature": false
+ }
+]
